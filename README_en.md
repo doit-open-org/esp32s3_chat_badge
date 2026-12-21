@@ -265,7 +265,7 @@ For technical discussion, hardware customization, or business cooperation:
 
 - Email: [lihonggang@doit.am](mailto:lihonggang@doit.am)
 - YOUTUBE: [https://youtu.be/hPDQxNm4Gzo](https://youtu.be/hPDQxNm4Gzo)
-- Purchase Link: [https://www.doiting.com](https://www.doiting.com)
+- Purchase Link: [https://www.doiting.com/product/s36824-anime-digital-badge-with-touchscreen-display-animated-images-app-uploads](https://www.doiting.com/product/s36824-anime-digital-badge-with-touchscreen-display-animated-images-app-uploads)
 
 WeChat:
 

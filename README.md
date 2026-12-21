@@ -265,7 +265,7 @@ python3 tools/check_repo.py
 
 - Email: [lihonggang@doit.am](mailto:lihonggang@doit.am)
 - YOUTUBE: [https://youtu.be/hPDQxNm4Gzo](https://youtu.be/hPDQxNm4Gzo)
-- 产品购买链接：[https://www.doiting.com](https://www.doiting.com)
+- 产品购买链接：[https://www.doiting.com/product/s36824-anime-digital-badge-with-touchscreen-display-animated-images-app-uploads](https://www.doiting.com/product/s36824-anime-digital-badge-with-touchscreen-display-animated-images-app-uploads)
 
 微信：
 
